@@ -2,13 +2,15 @@
 This page explains all the public methods for use with an instance of the Intersection object.
 
 ```D
-void lightsFromFile(string filepath)
+void addFileLights(string filepath)
 ```
 This method parses lights into the internal array of lights from a file specified by the programmer. Each line of your lights file should look like this:
 
 ```lightName, xPos, yPos```
 
 lightName can have spaces, and xPos and yPos have to be ints. There are no safeguards from this method so if you try something other than an int, something will break.
+
+This method throws a new exception if an incorrect path is passed to it. It **will** terminate your program if you pass it an invalid path.
 
 ```D
 void addLight(TrafficLight light)
